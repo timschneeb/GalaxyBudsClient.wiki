@@ -1,1 +1,0 @@
-Hi! This is a wiki for Galaxy Buds Client (unofficial). You can find here explanations on how to properly submit your issues, feature requests, how to get into translator mode, or common troubleshooting guide for you to help. Cheers!
