@@ -1,0 +1,1 @@
+[![website badge](https://img.shields.io/static/v1?label=My%20website&style=for-the-badge&message=timschneeberger.me&color=black)](https://timschneeberger.me)
